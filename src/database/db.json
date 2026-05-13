@@ -1,0 +1,58 @@
+[
+    {
+        "id": "1",
+        "customer": "John Doe",
+        "quantity": 2,
+        "food": "Burger",
+        "price": 12
+    },
+    {
+        "id": "2",
+        "customer": "Sarah Smith",
+        "quantity": 1,
+        "food": "Pizza",
+        "price": 18
+    },
+    {
+        "id": "3",
+        "customer": "Michael Brown",
+        "quantity": 3,
+        "food": "Pasta",
+        "price": 25
+    },
+    {
+        "id": "4",
+        "customer": "Emily Johnson",
+        "quantity": 2,
+        "food": "Sandwich",
+        "price": 10
+    },
+    {
+        "id": "5",
+        "customer": "David Wilson",
+        "quantity": 4,
+        "food": "Fried Rice",
+        "price": 30
+    },
+    {
+        "id": "6",
+        "customer": "Sophia Taylor",
+        "quantity": 1,
+        "food": "Chicken Curry",
+        "price": 15
+    },
+    {
+        "id": "7",
+        "customer": "Daniel Martinez",
+        "quantity": 5,
+        "food": "Noodles",
+        "price": 35
+    },
+    {
+        "customer": "Matthew Jackson",
+        "quantity": 4,
+        "food": "Noodles",
+        "price": 25,
+        "id": "78"
+    }
+]
